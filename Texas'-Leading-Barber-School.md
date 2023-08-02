@@ -1,0 +1,3 @@
+Welcome to the Texas-Leading-Barber-School wiki!
+
+Introducing Texas Barber College, the unrivaled choice for individuals seeking to hone their barbering skills in the Lone Star State. With a legacy of excellence spanning decades, our institution offers an exceptional curriculum curated by industry experts. Through hands-on training and comprehensive theoretical education, we prepare aspiring barbers to master their craft with precision and finesse. Join us at Texas Barber College today and embark on a transformative journey towards becoming one of Texas's premier barbers. https://txbarber.edu/
